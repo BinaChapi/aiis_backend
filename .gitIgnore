@@ -1,0 +1,30 @@
+# Node modules (very large, can be installed via package.json)
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Build directories (if using Babel, TypeScript, etc.)
+dist/
+build/
+
+# Coverage reports (if using test coverage tools)
+coverage/
+
+# Optional: database files if using SQLite or local DB files
+*.sqlite
+*.sqlite3
+
+# Optional: debug or temp files
+*.swp
